@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://dl.dropboxusercontent.com/u/40165535/live.png" alt="Live Charts" />
+  <img src="https://dl.dropboxusercontent.com/u/40165535/LiveCharts/live.png" alt="Live Charts" />
 </p>
 
  - MVVM Charting, Support for WPF Binding, All charts update when data changes.
