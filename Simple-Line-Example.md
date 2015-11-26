@@ -5,7 +5,7 @@
 XAML
 
 ```xml
-<liveCharts:LineChart Name="Chart">
+<liveCharts:LineChart>
   <liveCharts:LineChart.Series>
     <liveCharts:LineSerie Title="Maria" PrimaryValues="20, 40, 45, 60, 55, 60, 65, 70"></liveCharts:LineSerie>
     <liveCharts:LineSerie Title="John" PrimaryValues="30, 35, 43, 68, 65 ,70, 55, 60"></liveCharts:LineSerie>
