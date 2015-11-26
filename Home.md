@@ -2,7 +2,7 @@
   <img src="https://dl.dropboxusercontent.com/u/40165535/live.png" alt="Live Charts" />
 </p>
 
- - MVVM Charting.
+ - MVVM Charting, Support for WPF Binding, All charts update when data changes.
  - Good looking, animated and easy to customize charts, you can practically change all properties.
  - Easy to maintain and create new charts, as you can see in the source code, some charts have almost no code.
  - Supports zooming and panning.
