@@ -1,6 +1,4 @@
-# Line And Area Examples
-
-**Simple Example**
+# Simple Line Example
 
 ![](https://dl.dropboxusercontent.com/u/40165535/LiveCharts/SimpleLine.png)
 
