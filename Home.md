@@ -2,6 +2,8 @@
   <img src="https://dl.dropboxusercontent.com/u/40165535/LiveCharts/live.png" alt="Live Charts" />
 </p>
 
+Welcome to Live Charts wiki, click on any link on the right side to see related documentation or examples.
+
  - MVVM Charting, Support for WPF Binding, All charts update when data changes.
  - Good looking, animated and easy to customize charts, you can practically change all properties.
  - Easy to maintain and create new charts, as you can see in the source code, some charts have almost no code.
