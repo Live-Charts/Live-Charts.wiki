@@ -1,1 +1,1 @@
-If you have any trouble trying to reproduce any exmample, try cloning this repo, all examples are running there.
+If you have any trouble trying to reproduce any example, try cloning this repo, all examples are running there.
