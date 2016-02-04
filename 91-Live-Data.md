@@ -58,3 +58,15 @@ seriesCol[0].Values.Add(new WeatherViewModel
    DateTime = DateTime.Now
 });
 ```
+
+You can also add more series to `SeriesCol` instance and chart will automatically update
+```c#
+seriesCol.Add(new LineSeries 
+{
+    Values = new ChartValues<WeatherViewModel>
+    {
+        new WeatherViewModel { ... },
+        new WeatherViewModel { ... }
+    }
+});
+```
