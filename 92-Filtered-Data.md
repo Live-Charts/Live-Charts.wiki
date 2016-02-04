@@ -21,7 +21,8 @@ So we need to setup our chart to recive cities
 //create a configuration for City class
 var config = new SeriesConfiguration<City>()
                     .Y(city => city.Population); // use Population an Y
-                                                 // X will use default config, a zero based index
+                                                 // X will use default config,
+                                                 // a zero based index
             
 //create a series collection with this config
 seriesColl = new SeriesCollection(config);
