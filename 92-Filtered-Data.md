@@ -1,5 +1,4 @@
-In this case we are simulating a chart that pulls data from a data base according to a simple user filter, LiveCharts makes this easy
-
+In this case we are simulating a chart that pulls data from a data base according to a simple user filter, LiveCharts makes this easy [WPF full code](https://github.com/beto-rodriguez/Live-Charts/tree/master/WPFExamples/BarExamples/FilterChart), [WinForms full code]()(not built yet)
 <p align="center">
   <img src="https://dl.dropboxusercontent.com/u/40165535/filteredChart.gif" />
 </p>
