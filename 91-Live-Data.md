@@ -4,6 +4,16 @@ This example updates data every second, [WPF Full Code](https://github.com/beto-
   <img src="https://dl.dropboxusercontent.com/u/40165535/LiveData.gif"/>
 </p>
 
+Create a class as follows
+
+```c#
+public class WeatherViewModel
+{
+    public double Temperature { get; set; }
+    public DateTime DateTime { get; set; }
+}
+```
+
 ```c#
 //In this case we will not only plot double values
 //to make it easier to handle "live-data" we are going to use WeatherViewModel class
