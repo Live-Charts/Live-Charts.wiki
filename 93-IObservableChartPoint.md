@@ -6,7 +6,7 @@ This example explains how to update a chart when a property of your model change
   <img src="https://dl.dropboxusercontent.com/u/40165535/ObsevablePoint.gif" />
 </p>
 
-Define a view model that implements IObservableChartPoint
+Define a view model that implements `IObservableChartPoint`
 ```c#
 public class StoreViewModel : IObservableChartPoint
 {
